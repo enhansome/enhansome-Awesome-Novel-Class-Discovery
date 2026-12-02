@@ -477,6 +477,27 @@
         },
         {
           "node_type": "item",
+          "title": "Learning Intrinsic Hierarchy for Generalized Category Discovery (AAAI 2026) [paper]",
+          "description": "DuannYu/LEAH",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "【AAAI 2026】Learning Intrinsic Hierarchy for Generalized Category Discovery",
+            "homepage": null,
+            "id": 1096963338,
+            "language": "Python",
+            "license": null,
+            "last_commit": "2026-06-05T08:07:47Z",
+            "open_issues": 0,
+            "owner": "DuannYu",
+            "repo": "LEAH",
+            "stars": 2,
+            "topics": []
+          },
+          "first_seen": "2026-08-29T00:06:14.917Z"
+        },
+        {
+          "node_type": "item",
           "title": "BOLT: Benchmarking Open-World Learning for Text Classification (ACL Findings 2026) [paper]",
           "description": "CNIC-DSL/BOLT",
           "children": [],
@@ -512,27 +533,6 @@
             "open_issues": 0,
             "owner": "lytang63",
             "repo": "BIA",
-            "stars": 1,
-            "topics": []
-          },
-          "first_seen": "2026-08-29T00:06:14.917Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Learning Intrinsic Hierarchy for Generalized Category Discovery (AAAI 2026) [paper]",
-          "description": "DuannYu/LEAH",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "【AAAI 2026】Learning Intrinsic Hierarchy for Generalized Category Discovery",
-            "homepage": null,
-            "id": 1096963338,
-            "language": "Python",
-            "license": null,
-            "last_commit": "2026-06-05T08:07:47Z",
-            "open_issues": 0,
-            "owner": "DuannYu",
-            "repo": "LEAH",
             "stars": 1,
             "topics": []
           },
@@ -2582,7 +2582,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T06:06:49.112Z",
+    "last_updated": "2026-12-02T13:15:57.455Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of papers that studies Novel Class Discovery",

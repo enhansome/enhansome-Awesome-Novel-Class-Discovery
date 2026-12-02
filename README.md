@@ -82,9 +82,9 @@ More details are in this [survey](https://arxiv.org/abs/2403.01759).
 * TAR: Token-Aware Refinement for Fine-Grained Generalized Category Discovery (**CVPR** 2026) [\[paper\]](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_TAR_Token-Aware_Refinement_for_Fine-grained_Generalized_Category_Discovery_CVPR_2026_paper.html) [\[code\]](https://github.com/VectorYangYiStar/TAR) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-03-10
 * Learning through Creation: A Hash-Free Framework for On-the-Fly Category Discovery (**CVPR Findings** 2026) [\[paper\]](https://arxiv.org/abs/2603.13858) [\[code\]](https://github.com/brandinzhang/LTC) ⭐ 3 | 🐛 1 | 🌐 Python | 📅 2026-03-13
 * Multi-Modal Representation Learning via Semi-Supervised Rate Reduction for Generalized Category Discovery (**CVPR** 2026) [\[paper\]](https://openaccess.thecvf.com/content/CVPR2026/html/He_Multi-Modal_Representation_Learning_via_Semi-Supervised_Rate_Reduction_for_Generalized_Category_CVPR_2026_paper.html) [\[code\]](https://github.com/hewei98/SSR2-GCD) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-04-11
+* Learning Intrinsic Hierarchy for Generalized Category Discovery (**AAAI** 2026) [\[paper\]](https://ojs.aaai.org/index.php/AAAI/article/view/39236) [\[code\]](https://github.com/DuannYu/LEAH) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-06-05
 * BOLT: Benchmarking Open-World Learning for Text Classification (**ACL Findings** 2026) [\[paper\]](https://aclanthology.org/2026.findings-acl.667/) [\[code\]](https://github.com/CNIC-DSL/BOLT) ⭐ 2 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-04-20
 * Bures-Isotropy Alignment: Manifold Learning in Generalized Category Discovery (**ICLR** 2026) [\[paper\]](https://openreview.net/forum?id=nfVKTJ1MJ3) [\[code\]](https://github.com/lytang63/BIA) ⭐ 1 | 🐛 0 | 📅 2026-02-04
-* Learning Intrinsic Hierarchy for Generalized Category Discovery (**AAAI** 2026) [\[paper\]](https://ojs.aaai.org/index.php/AAAI/article/view/39236) [\[code\]](https://github.com/DuannYu/LEAH) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-06-05
 * TLSA: LLM-Guided Text-Label Space Alignment with Contrastive Learning for Generalized Category Discovery (**ACL** 2026) [\[paper\]](https://aclanthology.org/2026.acl-long.869/) [\[code\]](https://github.com/Wenxi-Xu/TLSA) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-06-26
 * The Devil Is in Gradient Entanglement: Energy-Aware Gradient Coordinator for Robust Generalized Category Discovery (**CVPR** 2026) [\[paper\]](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_The_Devil_Is_in_Gradient_Entanglement_Energy-Aware_Gradient_Coordinator_for_CVPR_2026_paper.html) [\[code\]](https://haiyangzheng.github.io/EAGC/)
 * Seeing Through the Shift: Causality-Inspired Robust Generalized Category Discovery (**CVPR** 2026) [\[paper\]](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_Seeing_Through_the_Shift_Causality-Inspired_Robust_Generalized_Category_Discovery_CVPR_2026_paper.html)
@@ -282,4 +282,4 @@ Please help us improve the above listing by submitting PRs of other papers in th
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
